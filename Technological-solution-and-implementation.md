@@ -1,0 +1,1 @@
+This section describes the development of the new model audit methodology for digital public procurement based on [OECD](https://www.oecd.org) guidance and international best practice as well as the development of the analytical tool for auditors.
